@@ -1,5 +1,5 @@
 {
-  "serverTime": "2026-12-17T02:42:01.223Z",
+  "serverTime": "2026-12-18T01:39:38.231Z",
   "results": [
     {
       "ok": true,
@@ -7,7 +7,7 @@
         "symbol": "QLD",
         "price": 68.65,
         "asOf": "2026-12-16T14:30:00.000Z",
-        "updatedAt": "2026-12-17T02:42:01.144Z",
+        "updatedAt": "2026-12-18T01:39:38.157Z",
         "sma200": 83.91,
         "gap": -18.19,
         "rsi14": 39.44,
@@ -51,7 +51,7 @@
         },
         "weeklyRsiConfirmedThrough": "2026-12-07",
         "weeklyRsiProvisional": true,
-        "priceIsIntraday": true,
+        "priceIsIntraday": false,
         "history": [
           {
             "date": "2026-01-05",
@@ -1023,7 +1023,7 @@
         "symbol": "TQQQ",
         "price": 45.45,
         "asOf": "2026-12-16T14:30:00.000Z",
-        "updatedAt": "2026-12-17T02:42:01.212Z",
+        "updatedAt": "2026-12-18T01:39:38.221Z",
         "sma200": 65.5,
         "gap": -30.61,
         "rsi14": 37.83,
@@ -1063,7 +1063,7 @@
         },
         "weeklyRsiConfirmedThrough": "2026-12-07",
         "weeklyRsiProvisional": true,
-        "priceIsIntraday": true,
+        "priceIsIntraday": false,
         "history": [
           {
             "date": "2026-01-05",
