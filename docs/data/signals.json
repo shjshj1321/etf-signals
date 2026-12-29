@@ -1,17 +1,17 @@
 {
-  "serverTime": "2026-12-26T02:32:21.753Z",
+  "serverTime": "2026-12-29T04:21:53.049Z",
   "results": [
     {
       "ok": true,
       "data": {
         "symbol": "QLD",
-        "price": 77.81,
-        "asOf": "2026-12-24T14:30:00.000Z",
-        "updatedAt": "2026-12-26T02:32:21.743Z",
-        "sma200": 84.17,
-        "gap": -7.56,
-        "rsi14": 46.56,
-        "rsi14Provisional": 47.16,
+        "price": 77.29,
+        "asOf": "2026-12-28T14:30:00.000Z",
+        "updatedAt": "2026-12-29T04:21:53.008Z",
+        "sma200": 84.23,
+        "gap": -8.24,
+        "rsi14": 47.16,
+        "rsi14Provisional": 46.75,
         "signal": {
           "level": 1,
           "by": [
@@ -28,8 +28,8 @@
           "level": 2,
           "rsiThreshold": 42,
           "gapThreshold": -18,
-          "priceAtCurrentSma": 69.02,
-          "priceChangePct": -11.29
+          "priceAtCurrentSma": 69.07,
+          "priceChangePct": -10.63
         },
         "rules": {
           "rsi": [
@@ -43,14 +43,10 @@
             -26
           ]
         },
-        "weeklyRsiConfirmedThrough": "2026-12-14",
+        "weeklyRsiConfirmedThrough": "2026-12-21",
         "weeklyRsiProvisional": true,
         "priceIsIntraday": true,
         "history": [
-          {
-            "date": "2026-01-13",
-            "close": 73.01
-          },
           {
             "date": "2026-01-14",
             "close": 71.49
@@ -1006,6 +1002,10 @@
           {
             "date": "2026-12-24",
             "close": 77.81
+          },
+          {
+            "date": "2026-12-28",
+            "close": 77.29
           }
         ],
         "note": "괴리율과 종가는 최신 제공 데이터 기준이며, 주봉 RSI는 완료된 주봉만 사용. 데이터 제공사 지연 가능."
@@ -1015,13 +1015,13 @@
       "ok": true,
       "data": {
         "symbol": "TQQQ",
-        "price": 54.49,
-        "asOf": "2026-12-24T14:30:00.000Z",
-        "updatedAt": "2026-12-26T02:32:21.677Z",
-        "sma200": 65.62,
-        "gap": -16.96,
-        "rsi14": 44.48,
-        "rsi14Provisional": 44.97,
+        "price": 54.01,
+        "asOf": "2026-12-28T14:30:00.000Z",
+        "updatedAt": "2026-12-29T04:21:53.042Z",
+        "sma200": 65.65,
+        "gap": -17.74,
+        "rsi14": 44.97,
+        "rsi14Provisional": 44.64,
         "signal": {
           "level": 0,
           "by": []
@@ -1034,8 +1034,8 @@
           "level": 1,
           "rsiThreshold": 43,
           "gapThreshold": -18,
-          "priceAtCurrentSma": 53.81,
-          "priceChangePct": -1.25
+          "priceAtCurrentSma": 53.84,
+          "priceChangePct": -0.32
         },
         "rules": {
           "rsi": [
@@ -1049,14 +1049,10 @@
             -45
           ]
         },
-        "weeklyRsiConfirmedThrough": "2026-12-14",
+        "weeklyRsiConfirmedThrough": "2026-12-21",
         "weeklyRsiProvisional": true,
         "priceIsIntraday": true,
         "history": [
-          {
-            "date": "2026-01-13",
-            "close": 55.6
-          },
           {
             "date": "2026-01-14",
             "close": 53.83
@@ -2012,6 +2008,10 @@
           {
             "date": "2026-12-24",
             "close": 54.49
+          },
+          {
+            "date": "2026-12-28",
+            "close": 54.01
           }
         ],
         "note": "괴리율과 종가는 최신 제공 데이터 기준이며, 주봉 RSI는 완료된 주봉만 사용. 데이터 제공사 지연 가능."
